@@ -1,0 +1,12 @@
+{
+  "moduleId": "webwaka-core-subscriptions",
+  "class": "core",
+  "version": "0.1.0",
+  "capabilities": [],
+  "dependencies": [],
+  "metadata": {
+    "name": "Subscriptions",
+    "description": "Core module for managing subscription lifecycle and billing cycles",
+    "owner": "WebWaka Core Team"
+  }
+}
